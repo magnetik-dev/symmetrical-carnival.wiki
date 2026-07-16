@@ -3,8 +3,8 @@
 |---|---|---|
 | 0.1.5  | Atlas  | May 2026  |
 | 0.2.3 | Bookmark  | May 2026  |
-|TBA | Canvas  | Jul 2026  |
-|TBA | Discourse | Skipped |
+| 0.3.2 | Canvas  | Jul 2026  |
+| NA | Discourse | Skipped |
 |TBA | Epoch| |
 |TBA | Folio| |
 |TBA | Genesis| |
